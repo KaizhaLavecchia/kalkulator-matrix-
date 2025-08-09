@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulator Matriks</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Kalkulator Matriks</h1>
+
+  <div class="matrix-container">
+    <div>
+      <h2>Matriks A</h2>
+      <div id="matrixA"></div>
+    </div>
+    <div>
+      <h2>Matriks B</h2>
+      <div id="matrixB"></div>
+    </div>
+  </div>
+
+  <div class="controls">
+    <select id="operation">
+      <option value="add">Penjumlahan (+)</option>
+      <option value="subtract">Pengurangan (-)</option>
+      <option value="multiply">Perkalian (×)</option>
+    </select>
+    <button id="calculate">Hitung</button>
+  </div>
+
+  <div id="result"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
